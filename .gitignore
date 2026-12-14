@@ -1,0 +1,14 @@
+# Go
+backend/bin/
+*.exe
+*.test
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Editor
+.DS_Store
+*.swp
+backend/counter-app
