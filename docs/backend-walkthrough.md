@@ -5,7 +5,7 @@
 ```go
 module counter-app
 
-go 1.21
+go 1.26
 ```
 
 `go.mod` does two things: it names the module and declares the minimum Go version.
